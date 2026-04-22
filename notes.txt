@@ -1,0 +1,11 @@
+Notes
+During the intial EDA we work on understanding the data, explore individual variables and the relationship between them, and form our hypothesis.
+The hypothesis is that fraudulent transactions are more likely to occur in "Tranfer and Cash Out".
+
+Outliers were not removed because they may be useful in our model
+
+
+
+The target variable is: "is fraud" which will indicate if a transaction is fradulent or not.
+1 represents Fraud
+0 represents not fraud
